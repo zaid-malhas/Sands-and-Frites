@@ -2,13 +2,23 @@
 
 A HoloCure-inspired 2D pixel-art top-down survivor roguelite (bullet heaven) starring 9 friends across Qatar desert heritage and Brussels street food, transit, surrealism, and bureaucracy parodies.
 
-## Highlights
+## Live Link
+https://zaid-malhas.github.io/Sands-and-Frites/
 
-- **9 Playable Friends**: Laith, Sully, Zaid, hosamthepixelman, Daud, Athif, Mehdi, Efradh, and Weddnation, each with unique starter weapons (Awakening at Lv 7), Specials, live forms/mounts, and 3 Innate Character Traits that auto-scale as you level up.
-- **Doha <-> Brussels Realm Teleportation**: Every 4 levels, teleport between sunlit Doha Desert (Pool A & B mini-bosses) and rain-slick Brussels Grand-Place streets (Pool C & D mini-bosses + Brussels street mobs).
-- **Touhou Spell-Card Apex Boss Duels**: Starting at Lv 6 (and directly playable via **Boss Duel**), all regular mobs vanish into a locked 1v1 arena against colossal 96x96 Apex Sovereigns (**Al-Miraj, Solar Pearl Sovereign** and **Le Grand Atomium Sovereign**) featuring 3 Spell Cards each, Graze rewards, and Spell-Break bullet cancels into Dinars.
-- **Deep Roguelite Buildcraft**: 31 weapons, 35 passives, 10 Anvil Collabs, 12 Golden Hammer Super Collabs, 10 Starter Weapon Trait Stamps, and a permanent refundable Souq Meta Shop.
-- **Pixel-Art Craft**: Strict 640x360 nearest-neighbor pixel grid, Sel-Out outlines, 294 packed sprites, bundled `pixelfx` combat effects, and GSAP Persona-inspired Ghutra Eye menus.
+## The Cast 
+Each friend brings their own starter weapon (Awakening at **Lv 7**), Special, live forms/mounts, and **3 innate traits** that auto-scale as you level up.
+
+| Friend | The Bit |
+| :--- | :--- |
+| **Laith** | Refuses to take off that olive shirt in peak Riyadh summer. Weaponized stink aura and buzzing flies. |
+| **Sully** | Dangerously proud of Azerbaijan. Flytrap turrets, tricolor flames, unprompted Baku lore. |
+| **Zaid** | Bouldering dyno slashes, chalk clouds, and an unbothered orange Persian-Shirazi cat swatting bullets. |
+| **hosamthepixelman** | Genuinely thinks cereal and cucumber build muscle. Punts mobs off-screen like an OmeTV skip. |
+| **Daud** | Ceremonial matcha snob meets Big-4 consulting psychosis. Persian rug glides, a golden lion, and a `BILLABLE` stamp. |
+| **Athif** | Electric blue BYD drifts, Indomie whips, the same triple-stripe jumper every day, and zero personal space. |
+| **Mehdi** | Kingdom Hearts key-blade, Hatsune Miku glowsticks, and golden ki power-ups straight out of a filler episode. |
+| **Efradh** | Chubba bunny tank. Blank stare, slippery drool puddles, absurd HP. |
+| **Weddnation** | Mega-LARPing *Crime & Punishment*, cardboard knights, startup founders, and Victorian poets all in one run. |
 
 ## Quick Start
 
