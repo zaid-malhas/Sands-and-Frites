@@ -1,0 +1,14 @@
+{
+  "name": "doha-x-brussels-survivors",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HoloCure-inspired pixel-art survivor roguelite blending Qatar desert/heritage lore with Brussels street food and bureaucracy chaos.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/selfcheck.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  }
+}
