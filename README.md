@@ -1,4 +1,5 @@
 # Sands & Frites
+A HoloCure-inspired 2D pixel-art top-down survivor roguelite (bullet heaven) starring 9 friends across Qatar desert heritage and Brussels street food, transit, surrealism, and bureaucracy parodies.
 
 ## Live Link
 https://zaid-malhas.github.io/Sands-and-Frites/
@@ -6,8 +7,6 @@ https://zaid-malhas.github.io/Sands-and-Frites/
 <img width="1730" height="967" alt="Screenshot Font page UI" src="https://github.com/user-attachments/assets/e3a7fa93-58d3-4b89-bff1-9aad0debeff3" />
 <img width="1724" height="967" alt="Screenshot Picking UI" src="https://github.com/user-attachments/assets/906ca672-3a01-4f6b-8ef1-8d738c57faf0" />
 
-
-A HoloCure-inspired 2D pixel-art top-down survivor roguelite (bullet heaven) starring 9 friends across Qatar desert heritage and Brussels street food, transit, surrealism, and bureaucracy parodies.
 
 ## The Cast 
 Each friend brings their own starter weapon (Awakening at **Lv 7**), Special, live forms/mounts, and **3 innate traits** that auto-scale as you level up.
